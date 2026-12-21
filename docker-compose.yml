@@ -1,0 +1,12 @@
+services:
+  bot:
+    build: .
+    container_name: university-assistant-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - university_data:/app/data
+
+volumes:
+  university_data:
